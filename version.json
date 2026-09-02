@@ -1,8 +1,8 @@
 {
-  "versionCode": 1,
+  "versionCode": 10000,
   "versionName": "1.0.0",
   "apkUrl": "https://github.com/EnergizeEra/StarsSpeaker/releases/latest/download/StarsSpeaker_release_v{version}.apk",
-  "desc": "暂无",
+  "desc": "首版发布",
   "forceUpdate": false,
   "publishDate": "2026-07-18"
 }
